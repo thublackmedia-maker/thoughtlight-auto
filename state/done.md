@@ -25,3 +25,4 @@
 - I'm Not Hungry
 - She Held The Rope
 - Work In Silence
+- Front Row – kid at Christmas show, spotlight only lights when mom & grandma arrive
