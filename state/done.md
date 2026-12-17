@@ -1,0 +1,27 @@
+# Titles/ideas already made – never repeat idea, setting or metaphor
+
+- Whos Coming For Christmas
+- He Learned To Braid
+- Same Bench Every Sunday
+- She Saved For Paris
+- Love Remembers
+- She Grew Up First
+- Who Fills His Tank
+- Who Answers Her
+- He Waited At 315
+- The Smaller Half
+- Lunchbox Notes
+- He Stayed Cold
+- She Planted Us
+- She Learned English For You
+- He Fixed Everything
+- Who Lights Hers
+- He Carried It For 20 Years
+- She Clapped When Nobody Else Did
+- Taking Turns
+- The Bridge
+- He Kept Us Afloat
+- He Sold Everything
+- I'm Not Hungry
+- She Held The Rope
+- Work In Silence
