@@ -32,17 +32,30 @@ Videos live on branch `media` of github.com/thublackmedia-maker/thoughtlight-aut
 
 ## Queue – `state/queue.json` on branch `main`
 List of items: `{"slug","title","type":"video"|"text","status":"ready"|"previewed"|"posted"|"held","caption","text","date","fb_post_id"}`.
-Posting order: seasonal/timely first, then alternate themes (parent / sibling / love / motivation) – never two of the same theme in a row.
+Posting order: from 19 Dec 2026 onward, NEW videos made from researched ideas (`"source":"research"`) always go before library videos; within that, seasonal/timely first, then alternate themes (parent / sibling / love / motivation) – never two of the same theme in a row.
 Always `git pull` before editing and push right after (`git -c push.negotiate=true push`). If a push is rejected, pull --rebase and retry once.
 
 ## Making a new video (production run)
 1. `sh engine/setup.sh` once.
-2. Research first (WebSearch, standard mode): what love / family / motivation stories and hooks are trending this week in the US (holidays, viral news moments, Reddit "wholesome" stories). Take only the *pattern and emotion*, never copy a specific video or person.
-3. Pick an idea that is NOT in `state/done.md` (no repeated setting, plot or metaphor).
+2. Take the first `todo` idea from `state/ideas.md` (researched from viral real-footage videos). If none are left, research first (WebSearch): real-footage love / family / motivation videos with millions of views on YouTube, TikTok/Douyin, Instagram, Facebook this month; add 5+ new ideas to ideas.md in the same format, then take the first. Take only the *pattern and emotion*, never copy a specific video or person.
+3. Double-check the idea is NOT in `state/done.md` (no repeated setting, plot or metaphor).
 4. Write `scenes/<mod>.py` + `scenes/<mod>aud.py` modelled on existing scenes (e.g. `bench.py`/`bnaudio.py`, `xmas.py`/`xmaudio.py`). Use `make_chunks(30.0, '<2-letter unique prefix>', 15.0)`.
 5. Check stills before full render: `PYTHONPATH=engine:scenes python3 engine/still.py <mod> 1,6,12,18,24,28` and Read the images. Fix overlaps, unreadable text, characters off-screen.
 6. Render: `sh engine/build.sh <mod> <prefix> <mod>aud "<Title>"` → `out/<slug>.mp4` and `.jpg`.
-7. Check a contact sheet of the final video, then commit the scene files to `main`, add the mp4+jpg to branch `media`, add the queue item (status `ready`), add the title to `state/done.md`.
+7. QA GATE (mandatory, see below). Only when it passes: commit the scene files to `main`, add the mp4+jpg to branch `media`, add the queue item (status `ready`), add the title to `state/done.md`.
+
+### QA gate – a video is DONE only when all of this passes
+A. Automatic: `python3 engine/qa.py out/<slug>.mp4` must exit 0 (format, 30 fps, 25–32 s, audio, loudness, no black gaps, no frozen picture, visible first second, <20 MB).
+B. Visual review: Read `out/<slug>.sheet.jpg` (12 frames) and also stills at 0.5 s, the twist and the thesis at full size. Answer every line YES, writing the answers into `out/<slug>.qa.json` under "visual":
+  1. Hook text on screen at 0.5 s, readable, top third.
+  2. No text in the bottom 25 % of the frame; no text overlapping other text or a speech bubble.
+  3. Every character fully inside the frame and readable at phone size; faces not covered by props.
+  4. The story is understandable with sound off (setup → twist → payoff) from the sheet alone.
+  5. No empty/dead frames, no glitches (missing limbs, objects floating, wrong-colour flashes).
+  6. Ending has the thesis + CTA and it fits on screen.
+  7. Original: nothing copied from a real video's people, names, words or from another creator.
+C. If anything fails: fix and re-render (max 3 rounds). If it still fails, do NOT queue it; mark the idea `blocked` in ideas.md with the reason.
+D. Add `"qa":"pass"` to the queue item. The review run must never preview a video whose queue item lacks `"qa":"pass"` (the 16 library videos made before 18 Dec are pre-approved and carry `"qa":"legacy"`).
 
 ### Quality standards (from Thụ – non-negotiable)
 - 1080x1920, 30 s, full vertical frame used, characters can be small, harmonious composition.
