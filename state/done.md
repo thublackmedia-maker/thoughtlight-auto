@@ -27,3 +27,4 @@
 - Work In Silence
 - Front Row – kid at Christmas show, spotlight only lights when mom & grandma arrive
 - She Kept The Other Shoe – son packs car for college, mom hides a box: one of his baby shoes + note, she keeps the other
+- She Said I'm Fine – daughter texts dad "I'm fine" under a storm cloud, he drives all night, dawn knock with two coffees, cloud rains out into a sun
