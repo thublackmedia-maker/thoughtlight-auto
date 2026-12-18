@@ -1,0 +1,34 @@
+{
+ "file": "out/she-kept-the-other-shoe.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 10.6,
+ "lufs": -15.1,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 92.687,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/she-kept-the-other-shoe.sheet.jpg",
+ "visual": {
+  "1_hook_at_0.5s": "YES \u2013 '18 YEARS. ONE CAR.' fully visible at 0.5 s in the top third",
+  "2_no_text_bottom_25_no_overlap": "YES (fixed: pennant overlapping caption in split, divider line through CTA)",
+  "3_characters_in_frame_faces_clear": "YES (fixed: rising shoe/box lid over son's face, mug over mom's face, mom half off-frame; zoomed split panels so characters read at phone size)",
+  "4_story_clear_sound_off": "YES \u2013 packing car \u2192 mom hides small box \u2192 goodbye \u2192 dorm: box from mom \u2192 baby shoe + note \u2192 split: each holds one shoe",
+  "5_no_dead_frames_or_glitches": "YES",
+  "6_thesis_cta_fit": "YES \u2013 'SHE TAUGHT YOU TO WALK... SO YOU COULD WALK AWAY.' + 'Call the one who let you go.'",
+  "7_original": "YES \u2013 only the 'mom sends child off to college' emotion; own story (secret box, one baby shoe each), own note text, own music; no real people, names or words"
+ },
+ "visual_pass": true
+}
