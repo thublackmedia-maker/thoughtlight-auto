@@ -1,0 +1,34 @@
+{
+ "file": "out/a-year-of-allowance.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 11.2,
+ "lufs": -15.0,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 68.9702,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/a-year-of-allowance.sheet.jpg",
+ "visual": {
+  "1_hook_0.5s": "YES - 'DAD WORE THE SAME OLD SHIRT...' white Anton at y330 from frame 0, top third",
+  "2_no_bottom_text_no_overlap": "YES - captions/season tags/bubbles all above y~1150; bubbles ('Same shirt again, Dad?', 'For you, Dad.', 'Over the old one?') never overlap captions; DAY ONE photo card sits below the caption band",
+  "3_characters_in_frame": "YES - Dad and son fully inside every shot at 1.75x living-room camera; held jersey moved to Dad's side so his face stays clear; dressing move lasts 0.3 s only",
+  "4_story_sound_off": "YES - Dad in faded patched shirt at every game -> son saves through SPRING/SUMMER/FALL/WINTER (no ice cream, no toys, coin in FOR DAD box, wall drawing of a jersey fills with red crayon) -> game night gift, red 'DAD 1' jersey -> Dad pulls it on over the old grey shirt -> 'DAY ONE' photo: same shirt holding the newborn -> hug",
+  "5_no_dead_frames_glitches": "YES - only 0.22 s dips between sets (never black); no missing limbs or stray flashes",
+  "6_thesis_cta": "YES - 'HE SAVED FOR A YEAR. / DAD WILL WEAR IT FOREVER.' + 'Tag a dad who never buys himself anything.' fits on screen",
+  "7_original": "YES - only the emotional pattern (kid saves allowance for dad's jersey); no real names/brands/teams, invented crayon-jersey progress drawing and 'worn the day you were born' twist, own chords and melodies"
+ },
+ "visual_pass": true
+}
