@@ -31,3 +31,4 @@
 - So She Wouldnt Be Alone – mom's hair falls like autumn leaves, she hides under a hat, son shaves hers then his own; two bald heads in the mirror, spring sprouts
 - Four Birthdays Away – mom works abroad 4 years; two stacked worlds (her night kitchen / his sunny room), birthdays on a phone, paper stars on his wall, coin jar "HIS SCHOOL"; surprise at the school gate, 4 stars return around the hug
 - Say It Once – stepdad wears a 'HELLO BEN' name tag for 12 years (teddy, swim, rain umbrella, waiting room); steps out of her graduation photo, she calls 'Get in here, Dad', tag flips to DAD
+- A Year Of Allowance – dad wears one faded patched shirt to every game; son saves a year (no ice cream/toys, FOR DAD shoebox, crayon jersey on wall fills each season); red DAD 1 jersey pulled on over the old shirt, which he wore the day the son was born (DAY ONE photo)
