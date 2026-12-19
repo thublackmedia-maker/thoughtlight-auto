@@ -30,3 +30,4 @@
 - She Said I'm Fine – daughter texts dad "I'm fine" under a storm cloud, he drives all night, dawn knock with two coffees, cloud rains out into a sun
 - So She Wouldnt Be Alone – mom's hair falls like autumn leaves, she hides under a hat, son shaves hers then his own; two bald heads in the mirror, spring sprouts
 - Four Birthdays Away – mom works abroad 4 years; two stacked worlds (her night kitchen / his sunny room), birthdays on a phone, paper stars on his wall, coin jar "HIS SCHOOL"; surprise at the school gate, 4 stars return around the hug
+- Say It Once – stepdad wears a 'HELLO BEN' name tag for 12 years (teddy, swim, rain umbrella, waiting room); steps out of her graduation photo, she calls 'Get in here, Dad', tag flips to DAD
