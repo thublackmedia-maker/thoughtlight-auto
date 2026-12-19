@@ -29,3 +29,4 @@
 - She Kept The Other Shoe – son packs car for college, mom hides a box: one of his baby shoes + note, she keeps the other
 - She Said I'm Fine – daughter texts dad "I'm fine" under a storm cloud, he drives all night, dawn knock with two coffees, cloud rains out into a sun
 - So She Wouldnt Be Alone – mom's hair falls like autumn leaves, she hides under a hat, son shaves hers then his own; two bald heads in the mirror, spring sprouts
+- Four Birthdays Away – mom works abroad 4 years; two stacked worlds (her night kitchen / his sunny room), birthdays on a phone, paper stars on his wall, coin jar "HIS SCHOOL"; surprise at the school gate, 4 stars return around the hug
