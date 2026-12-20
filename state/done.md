@@ -32,3 +32,4 @@
 - Four Birthdays Away – mom works abroad 4 years; two stacked worlds (her night kitchen / his sunny room), birthdays on a phone, paper stars on his wall, coin jar "HIS SCHOOL"; surprise at the school gate, 4 stars return around the hug
 - Say It Once – stepdad wears a 'HELLO BEN' name tag for 12 years (teddy, swim, rain umbrella, waiting room); steps out of her graduation photo, she calls 'Get in here, Dad', tag flips to DAD
 - A Year Of Allowance – dad wears one faded patched shirt to every game; son saves a year (no ice cream/toys, FOR DAD shoebox, crayon jersey on wall fills each season); red DAD 1 jersey pulled on over the old shirt, which he wore the day the son was born (DAY ONE photo)
+- Go On Ahead – a couple carries paper lanterns down one road through 4 seasons (1964 spring → 2026 winter night); on a snowy hill his lantern fades, she cups it: 'Go on ahead, love. I'll catch up.'; it rises into a star; every night she says goodnight to it from her window
