@@ -1,0 +1,34 @@
+{
+ "file": "out/the-last-mile.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 13.3,
+ "lufs": -15.0,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 75.9245,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/the-last-mile.sheet.jpg",
+ "visual": {
+  "1_hook_at_0.5s": "YES - 'SHE ALMOST QUIT AT MILE 25...' readable, top third (y 330)",
+  "2_no_text_bottom_25pct_no_overlap": "YES - all captions y<=632; signs/tags/bubbles above y 1250; no caption/bubble overlap",
+  "3_characters_in_frame": "YES - runner, stranger, kids, next runner fully inside frame at all 12 sheet moments; faces clear",
+  "4_story_sound_off": "YES - heavy backpack (2 JOBS/BILLS/NO SLEEP) -> stops 'I can't' -> stranger takes a strap -> finish, kids GO MOM! -> he jogs back for the next runner",
+  "5_no_dead_frames_glitches": "YES - street scrolls continuously, no missing limbs or flashes; qa freeze/black checks pass",
+  "6_thesis_and_cta_fit": "YES - 'YOU DON'T NEED THEIR NAME. / BE THE STRANGER / WHO RUNS THE LAST MILE.' + 'Tag someone who ran a mile with you.' within width",
+  "7_original": "YES - only the pattern (stranger helps exhausted runner finish) used; own characters, words, metaphor and own music"
+ },
+ "visual_pass": true
+}
