@@ -1,0 +1,34 @@
+{
+ "file": "out/he-never-cried.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 13.3,
+ "lufs": -15.0,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 65.9536,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/he-never-cried.sheet.jpg",
+ "visual": {
+  "1_hook_top_third_at_0.5s": "YES - 'DAD HAD A FACE MADE OF STONE.' white Anton at y~330 from frame 0, stone-grey head visible",
+  "2_no_text_bottom_25pct_no_overlaps": "YES - all captions/year labels/thesis in top 640 px; bubbles above heads, none overlap captions; CTA clear of hearts/window",
+  "3_characters_in_frame_faces_clear": "YES - dad, mom, daughter, young couple fully inside frame; newspaper held below chin; hand-over-mouth only after shatter",
+  "4_story_with_sound_off": "YES - stone-faced dad -> mom opens 1996 dress box, first crack -> 1996 flashback he cries at the altar -> daughter walks out in same dress, stone shatters -> he cries, hug",
+  "5_no_dead_frames_or_glitches": "YES - camera always moving, warm flashes on era cuts only (0.35 s), no missing limbs or floating props",
+  "6_thesis_and_cta_fit": "YES - 'THE TOUGHEST DADS ONLY CRY / FOR THE GIRLS / THEY LOVE.' + 'Tag the dad who would cry at this.' fully on screen",
+  "7_original": "YES - only the emotional pattern (macho dad moved by wedding dress) kept; stone-face metaphor, flashback, characters, words and music (own chords + PD Wagner Bridal Chorus 1850) are original"
+ },
+ "visual_pass": true
+}
