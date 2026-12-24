@@ -561,5 +561,17 @@
     "echoes": "so-she-wouldnt-be-alone",
     "photo": "so-she-wouldnt-be-alone.jpg",
     "note": "written by posting run (no previewed text item in queue)"
+  },
+  {
+    "slug": "text-the-other-mitten",
+    "title": "The Other Mitten",
+    "type": "text",
+    "status": "posted",
+    "caption": "",
+    "text": "My mom worked the register at a small grocery store for twenty-two years.\n\nEvery Christmas Eve, she came home with something odd in her coat pocket. A peppermint. A folded drawing. Once, a single mitten with a note pinned to it: \"You'll find the other one.\"\n\nWe never understood. She'd just smile and put it on the windowsill.\n\nThe year she retired, the store threw her a tiny party in the break room. We expected cake and a card.\n\nInstead, people kept coming in. An old man who said she paid for his milk the winter he lost his job. A young nurse who said Mom once let her cry at register 3 at midnight and never rang up the tissues. A boy, now taller than me, holding the other mitten.\n\nForty-one people. Forty-one small things she never told us about.\n\nShe thought she was just giving out change.\n\nWho was quietly kind to you when nobody was watching?",
+    "date": "2026-12-24",
+    "fb_post_id": "1514135035106189_122122128915543807",
+    "echoes": "she-came-back-with-an-angel",
+    "note": "written by text-post run (no previewed text item in queue)"
   }
 ]
