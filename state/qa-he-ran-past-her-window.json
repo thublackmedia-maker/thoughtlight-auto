@@ -1,0 +1,34 @@
+{
+ "file": "out/he-ran-past-her-window.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 11.8,
+ "lufs": -15.0,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 137.853,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/he-ran-past-her-window.sheet.jpg",
+ "visual": {
+  "1_hook": "YES \u2013 'SHE NEEDED A PIECE OF DAD'S LIVER...' in Anton, top third, visible at 0.5 s; second line from 1.3 s",
+  "2_text_safe": "YES \u2013 all captions in the top band (y 330\u2013632); bubbles and signs above y 1150; nothing in bottom 25 %; no overlaps (scale-scene bubble moved right of the dial)",
+  "3_characters": "YES \u2013 dad, daughter fully in frame in every scene at zoom 1.22\u20131.56; window girl clipped to her window; faces clear of props and arms (raised arms re-angled)",
+  "4_story_sound_off": "YES \u2013 hospital chart NOT YET \u2192 5 AM runs past her window MARCH/JUNE/SEPTEMBER with her signs, belly shrinking \u2192 DAY 112 needle green, READY \u2192 two beds, hands meet, matching heart patches \u2192 one year later running together",
+  "5_no_glitches": "YES \u2013 no dead frames; short dark dips only at cuts; no missing limbs or floating objects",
+  "6_ending": "YES \u2013 thesis 'SOME DADS GIVE YOU / A PIECE OF / THEMSELVES.' + CTA 'Tag a dad who would run for you.' fits on screen",
+  "7_original": "YES \u2013 only the pattern (dad gets healthy to donate liver) taken; own characters, setting (window runs, paper crown, signs), words and own music"
+ },
+ "visual_pass": true
+}
