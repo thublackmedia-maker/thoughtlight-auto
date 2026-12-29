@@ -1,0 +1,34 @@
+{
+ "file": "out/keys-with-our-names.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 12.7,
+ "lufs": -15.2,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 67.3363,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/keys-with-our-names.sheet.jpg",
+ "visual": {
+  "1_hook_at_0.5s": "YES – 'EVERY NIGHT ON THE BUS HOME...' readable at 0.5 s in the top third, 2021 label under it, night bus with mom and three sleeping kids",
+  "2_no_text_bottom_25_no_overlap": "YES – captions/labels in the top band (y<640), staggered so they never overlap; the yard sign text stays above y 1440; only one speech bubble at a time, above heads",
+  "3_characters_in_frame_faces_clear": "YES – mom and kids fully inside the frame in the bus, room and yard; keys hang below hands, not over faces; sign close-up frames the sign only",
+  "4_story_with_sound_off": "YES – 2021/2023/2025 she draws the same house on the fogged bus window while the kids sleep and it fades (2025 she adds SOON) → two jobs, one room, a jar labelled HOME filling as the calendar flips → 2026 'Whose house is this?' / 'We're just looking' → she kneels and hands each kid a key, the FOR SALE sign turns around: MIA · JO · BEN & MOM → the bus-window drawing lines up over the real house → hug, 'Welcome home.'",
+  "5_no_dead_frames_or_glitches": "YES – qa.py clean; scene dips 0.25 s; no missing limbs, floating props or colour flashes",
+  "6_thesis_and_cta_fit": "YES – 'SHE DREW IT FOR YEARS / BEFORE SHE / COULD BUY IT.' + 'Tag a mom who built a home from nothing.' fully on screen on a darkened band",
+  "7_original": "YES – only the pattern (mom surprises her kids with the keys to their own home) is used; own characters and invented names, own fogged-window metaphor, own text, own music; differs from Lights In Our Window (no suitcase/adoption, mom earns it)"
+ },
+ "visual_pass": true
+}
