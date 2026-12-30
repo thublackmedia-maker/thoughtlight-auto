@@ -1,0 +1,34 @@
+{
+ "file": "out/he-sang-it-back.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 11.8,
+ "lufs": -15.0,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 128.406,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/he-sang-it-back.sheet.jpg",
+ "visual": {
+  "1_hook_0.5s": "YES - 'SHE SANG TO HIM EVERY MORNING.' in white Anton at y330, top third, readable from frame 1",
+  "2_no_text_bottom25_no_overlap": "YES - all captions/labels in 0-640 band, bubbles above heads (~y700-1000); thesis CTA sits over darkened band, wall sign has no text",
+  "3_characters_in_frame": "YES - mom, boy, son, two regulars fully in frame at u 36-64 scaled 1.3-1.6x; faces clear; birds/basket/newspaper never cover faces",
+  "4_story_sound_off": "YES - 1996 kitchen song + paper bird -> 2026 grey laundromat -> 9/11 AM/2 PM paper birds bring colour -> 5 PM son in doorway singing -> hug",
+  "5_no_dead_frames_glitches": "YES - no empty frames; grey-to-colour mask is intentional; limbs intact in hug",
+  "6_thesis_cta": "YES - 'SHE SANG TO YOU FIRST. / NOW SING IT / BACK TO HER.' + 'Call the one who sang you to sleep.' fits on screen",
+  "7_original": "YES - only the emotional pattern (a son returning a mother's song) is used; laundromat, paper birds, lullaby lyric/melody and characters are original"
+ },
+ "visual_pass": true
+}
