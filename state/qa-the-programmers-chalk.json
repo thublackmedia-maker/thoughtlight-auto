@@ -1,0 +1,34 @@
+{
+ "file": "out/the-programmers-chalk.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 12.1,
+ "lufs": -15.0,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 42.5446,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/the-programmers-chalk.sheet.jpg",
+ "visual": {
+  "1_hook_top_third": "YES - 'HE WROTE CODE 14 HOURS A DAY...' on screen from frame 0 at y 330 with the 2026 label; '...BUT ONE PHOTO KEPT CALLING HIM.' joins at 1.3 s",
+  "2_no_bottom_text_no_overlap": "YES - captions, year labels and thesis only in the top band (y<640); bubbles and board chalk letters stay between y 900 and 1300; girl's bubble is pushed right so it never covers the teacher; no text overlaps text",
+  "3_characters_in_frame": "YES - programmer, teacher, 8 kids, leavers, old teacher, grown girl and the two returning students all fully inside the frame; doorway pair moved in from the right edge; faces not covered by props (photo and chalk boxes held beside the face/at chest)",
+  "4_story_sound_off": "YES - night office, programmer stares at a village photo ('Those kids still have no teacher...') -> quits, climbs the mountain with chalk -> cracked board, code symbols turn into stars, ABC, rocket, 'Can I fly that high?' / 'Even higher.' -> 2029/2033/2037 kids walk down one by one, his chalk box empties, he greys -> 2040 last stub crumbles, door opens, the grown girl with a new box ('You gave us all your chalk.' / 'Now it's our turn to teach.') and two more behind her, the rocket relights gold, hug",
+  "5_no_dead_frames_glitches": "YES - every shot has motion (typing, walking, drawing, seasons falling, door light); limbs and props attached; QA found no freezes or black gaps",
+  "6_thesis_cta_fits": "YES - TEACH ONE CHILD. / THEY'LL CLIMB BACK / FOR TEN MORE. / Tag the teacher who changed your life. all inside the width",
+  "7_original": "YES - only the pattern (city programmer leaves to teach mountain-village kids) is taken; own characters, code-into-stars and chalk-box metaphor, return-of-the-student twist, own lines and own melody/chords"
+ },
+ "visual_pass": true
+}
