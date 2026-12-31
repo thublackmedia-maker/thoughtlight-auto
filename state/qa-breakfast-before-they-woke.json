@@ -1,0 +1,34 @@
+{
+ "file": "out/breakfast-before-they-woke.mp4",
+ "ok": true,
+ "duration": 30.0,
+ "size_mb": 11.9,
+ "lufs": -15.1,
+ "black": [],
+ "freezes": [],
+ "first_frame_luma": 135.415,
+ "checks": {
+  "video_stream": true,
+  "audio_stream": true,
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "h264_yuv420p": true,
+  "duration_25_to_32s": true,
+  "size_under_20MB": true,
+  "loudness_-19_to_-13_LUFS": true,
+  "no_black_gaps": true,
+  "no_frozen_segments": true,
+  "first_second_visible": true
+ },
+ "sheet": "out/breakfast-before-they-woke.sheet.jpg",
+ "visual": {
+  "1_hook_top_third": "YES - 'EVERY SCHOOL MORNING...' fully on screen from frame 0 at y 330 with the 2006 label; '...THEY MADE HER SMILE FIRST.' joins at 1.2 s",
+  "2_no_bottom_text_no_overlap": "YES - captions, year labels and thesis only in the top band (y<640); bubbles, fridge note and WORK/HOME labels all above y 1440; no text overlaps text or bubbles",
+  "3_characters_in_frame": "YES - mom, dad, little girl, old parents and grown daughter fully in frame at every beat; dad's plate carried at chest height beside (not over) his face; parents' heads clear above the duvet",
+  "4_story_sound_off": "YES - 2006 parents make her an egg with a ketchup smiley -> 2026 she lives far away, two plates not three, 'Do you think she eats breakfast?' -> night flight WORK->HOME -> 5:40 AM she lets herself in, cooks, draws ketchup smileys -> they wake to breakfast in bed, tears, hug",
+  "5_no_dead_frames_glitches": "YES - no empty frames; eggs only appear after she cooks them; limbs and props attached; lighting goes night -> dawn -> morning consistently",
+  "6_thesis_cta_fits": "YES - THEY MADE YOUR MORNINGS. / GO HOME AND / MAKE THEIRS. / Tag who made your breakfast growing up. all inside the width",
+  "7_original": "YES - only the pattern (child working far away sneaks home and surprises sleeping parents) is taken; own characters, ketchup-smiley breakfast motif, lines, flight/bedroom staging and own melody/chords"
+ },
+ "visual_pass": true
+}
